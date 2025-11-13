@@ -7,6 +7,8 @@
     pkgs.dotnet-sdk
     pkgs.gcc
     pkgs.cmake
+    pkgs.pkg-config
+    pkgs.gdb
     pkgs.qt5.qtbase
     pkgs.qt5.qtsvg
     pkgs.qt5.qtcharts
