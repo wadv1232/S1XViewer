@@ -1,21 +1,14 @@
+
 #ifndef GEOMETRY_H
 #define GEOMETRY_H
 
-#include <QString>
+// This is a placeholder for the geometry classes.
+// It will be replaced with a concrete implementation based on Qt's data types (e.g., QPointF, QPolygonF).
 
-namespace S1XViewer
-{
-    namespace Types
-    {
-        class Geometry
-        {
-        public:
-            Geometry();
-            virtual ~Geometry();
+class Geometry {
+public:
+    virtual ~Geometry() = default;
+    // The actual geometry data and methods will be defined here.
+};
 
-            QString geometryType;
-        };
-    }
-}
-
-#endif // GEOMETRY_H
+#endif

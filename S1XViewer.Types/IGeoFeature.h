@@ -7,8 +7,9 @@
 #include <string>
 #include <vector>
 
-// Assuming Geometry is a class from a geometry library. A forward declaration might be enough.
+// Forward declarations
 class Geometry;
+class Renderer;
 
 namespace S1XViewer {
     namespace Types {
@@ -55,7 +56,7 @@ namespace S1XViewer {
             Geometry* geometry = nullptr;
 
             virtual std::string getSymbolName() const = 0;
-            // Skipping Render for now, as it requires more context on the rendering pipeline.
+            virtual void Render(Renderer& renderer) const = 0;
         };
     }
 }

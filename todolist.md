@@ -1,20 +1,41 @@
-1. **Complete the C++ Interface Conversion:**
-    *   Create C++ implementations for the `FromXml` and `GetData` methods in the generated interfaces. (Partially Complete)
-    *   Flesh out the `Render` method in `IGeoFeature.h`. (To-Do)
-    *   Replace the placeholder for the geometry library with a concrete implementation. (To-Do)
-    *   Create `.cpp` files for the interfaces and implement the methods. (Partially Complete)
+# S1XViewer C++ Porting Plan
 
-2.  **Refactor `DataLoader`:**
-    *   Modify `S1XViewer.Model/DataLoader.cpp` to use the new C++ interfaces. (Done)
-    *   Instead of returning a `QDomDocument`, the `load` method should return a top-level feature object (e.g., `IMetaFeature`, `IInformationFeature`, or `IGeoFeature`). (Done, but placeholder implementation)
+## 1. C++ Porting of C# S102 Parser (In Progress)
 
-3.  **Build and Test:**
-    *   Compile the project to ensure that the changes are correct. (In Progress)
-    *   Write unit tests for the new C++ classes and methods.
+*   [x] **Project Structure:**
+    *   [x] Create directories for C++ code (`S1XViewer.Model`, `S1XViewer.Types`).
+*   [x] **C++ Interfaces:**
+    *   [x] Create a central `Interfaces.h` file to declare C++ interfaces mirroring the C# ones.
+*   [x] **Base and Concrete Classes:**
+    *   [x] Create `DataParserBase.h` and `.cpp`.
+    *   [x] Create `S102DataParser.h` and `.cpp` with placeholder methods.
+    *   [x] Create `S102DataPackage.h` and `.cpp`.
+    *   [x] Create `FeatureFactory.h` and `.cpp`.
+    *   [x] Create `GeoFeature.h` and `.cpp`.
+    *   [x] Create `DataPackageParser.h` and `.cpp`.
+    *   [x] Create `S1xxDataPackage.h` and `.cpp`.
+*   [ ] **Data Package and Feature Parsing Logic:**
+    *   [ ] Implement `DataPackageParser` to parse data package metadata from XML.
+    *   [ ] Implement `FeatureFactory` to create feature objects from XML.
+*   [ ] **HDF5 and GDAL Integration:**
+    *   [ ] Integrate HDF5 and GDAL libraries into the C++ project.
+    *   [ ] Implement HDF5 data reading logic in `S102DataParser`.
+    *   [ ] Implement TIFF creation logic using GDAL in `S102DataParser`.
 
-4.  **Update Todolist:**
-    *   Review and update the `todolist.md` as tasks are completed.
+## 2. `DataLoader` Refactoring (Done)
 
-5.  **Final Testing and Git Commit:**
-    *   Perform a full integration test of the application.
-    *   Commit the changes to the git repository with a descriptive message.
+*   [x] Modify `S1XViewer.Model/DataLoader.cpp` to use the new C++ interfaces.
+*   [x] The `load` method now returns a top-level feature object (`IMetaFeature`, `IInformationFeature`, or `IGeoFeature`) instead of `QDomDocument`.
+
+## 3. Build, Test, and Validation (To Do)
+
+*   [ ] **Add vcpkg to dev.nix:**
+    *   [ ] Add vcpkg to `dev.nix` to manage C++ dependencies like HDF5 and GDAL.
+*   [ ] **Compilation:**
+    *   [ ] Ensure the entire C++ project compiles without errors after implementing parsing logic.
+*   [ ] **Unit Testing:**
+    *   [ ] Write unit tests for the `FromXml` and data parsing methods.
+    *   [ ] Write unit tests for the `Render` method in `IGeoFeature`.
+    *   [ ] Write unit tests for the `DataLoader` to verify correct feature object creation.
+*   [ ] **Integration Testing:**
+    *   [ ] Test the entire flow from loading a data package to rendering the features.

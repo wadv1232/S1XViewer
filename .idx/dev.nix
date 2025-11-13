@@ -11,6 +11,7 @@
     pkgs.qt5.qtsvg
     pkgs.qt5.qtcharts
     pkgs.hdf5
+    pkgs.gdal
   ];
 
   # Sets environment variables in the workspace
