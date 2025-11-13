@@ -142,7 +142,7 @@ CMAKE_OBJCOPY:FILEPATH=/nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-1
 CMAKE_OBJDUMP:FILEPATH=/nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/objdump
 
 //No help, variable specified on the command line.
-CMAKE_PREFIX_PATH:UNINITIALIZED=/nix/store/mxzy0raba8g4843bhvk2i5ypznm71i4k-qtbase-5.15.12
+CMAKE_PREFIX_PATH:UNINITIALIZED=/usr/lib/x86_64-linux-gnu/cmake/Qt5
 
 //Value Computed by CMake
 CMAKE_PROJECT_DESCRIPTION:STATIC=

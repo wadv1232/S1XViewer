@@ -1,0 +1,13 @@
+
+<S100_ExchangeSet>
+    <S100_Dataset>
+        <S100_DatasetMetadata>
+            <fileName>S102/dataset.h5</fileName>
+            <feature>
+                <S102_Feature>
+                    <name>Sample S102 Feature</name>
+                </S102_Feature>
+            </feature>
+        </S100_DatasetMetadata>
+    </S100_Dataset>
+</S100_ExchangeSet>

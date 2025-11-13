@@ -1,48 +1,38 @@
 
 #include "DataPackageParser.h"
-#include "FeatureFactory.h"
-#include "S102DataParser.h" // Assuming S102 is one of the supported formats
 #include "S1XViewer.Types/S1xxDataPackage.h"
-#include "S1XViewer.Types/S102DataPackage.h"
+#include <tinyxml2.h>
 
-// Assuming pugixml is used for XML parsing
-#include "pugixml.hpp"
+using namespace tinyxml2;
 
 namespace S1XViewer {
     namespace Model {
         DataPackageParser::DataPackageParser() {}
-
         DataPackageParser::~DataPackageParser() {}
 
-        std::vector<Types::IS1xxDataPackage*> DataPackageParser::Parse(const std::string& xmlFileName) {
-            std::vector<Types::IS1xxDataPackage*> dataPackages;
+        std::vector<S1XViewer::Types::IS1xxDataPackage*> DataPackageParser::Parse(const std::string& xmlFileName) {
+            std::vector<S1XViewer::Types::IS1xxDataPackage*> dataPackages;
 
-            pugi::xml_document doc;
-            pugi::xml_parse_result result = doc.load_file(xmlFileName.c_str());
+            XMLDocument doc;
+            if (doc.LoadFile(xmlFileName.c_str()) != XML_SUCCESS) {
+                return dataPackages;
+            }
 
-            if (result) {
-                pugi::xml_node root = doc.document_element(); 
+            XMLElement* root = doc.FirstChildElement("S100_ExchangeSet");
+            if (!root) {
+                return dataPackages;
+            }
 
-                for (pugi::xml_node featureNode = root.child("feature"); featureNode; featureNode = featureNode.next_sibling("feature")) {
-                    
-                    std::string featureType = featureNode.attribute("type").as_string();
-                    std::string featureFile = featureNode.attribute("file").as_string();
-
-                    DataParserBase* dataParser = nullptr;
-                    if (featureType == "S102") {
-                        dataParser = new S102DataParser();
-                    }
-
-                    if (dataParser && !featureFile.empty()) {
-                        Types::IS1xxDataPackage* dataPackage = dataParser->Parse(featureFile);
-                        if (dataPackage) {
-                            dataPackages.push_back(dataPackage);
-                        }
-                        delete dataParser;
-                    }
+            for (XMLElement* element = root->FirstChildElement("S100_Dataset"); element != nullptr; element = element->NextSiblingElement("S100_Dataset")) {
+                S1XViewer::Types::S1xxDataPackage* dataPackage = new S1XViewer::Types::S1xxDataPackage();
+                
+                XMLElement* metadataElement = element->FirstChildElement("S100_DatasetMetadata");
+                if (metadataElement) {
+                    dataPackage->fileName = metadataElement->FirstChildElement("fileName")->GetText();
+                    // In a real implementation, you would parse the rest of the metadata here.
                 }
-            } else {
-                // Handle XML loading error
+
+                dataPackages.push_back(dataPackage);
             }
 
             return dataPackages;
