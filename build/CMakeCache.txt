@@ -141,6 +141,9 @@ CMAKE_OBJCOPY:FILEPATH=/nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-1
 //Path to a program.
 CMAKE_OBJDUMP:FILEPATH=/nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/objdump
 
+//No help, variable specified on the command line.
+CMAKE_PREFIX_PATH:UNINITIALIZED=/nix/store/mxzy0raba8g4843bhvk2i5ypznm71i4k-qtbase-5.15.12
+
 //Value Computed by CMake
 CMAKE_PROJECT_DESCRIPTION:STATIC=
 
@@ -225,7 +228,7 @@ Qt5Gui_DIR:PATH=/nix/store/vivljln9hk7x4vxdjyng1qpzc5m3vscs-qtbase-5.15.12-dev/l
 Qt5Widgets_DIR:PATH=/nix/store/vivljln9hk7x4vxdjyng1qpzc5m3vscs-qtbase-5.15.12-dev/lib/cmake/Qt5Widgets
 
 //The directory containing a CMake configuration file for Qt5.
-Qt5_DIR:PATH=/nix/store/vivljln9hk7x4vxdjyng1qpzc5m3vscs-qtbase-5.15.12-dev/lib/cmake/Qt5
+Qt5_DIR:PATH=Qt5_DIR-NOTFOUND
 
 //Value Computed by CMake
 S1XViewer_BINARY_DIR:STATIC=/home/user/S1XViewer/build
@@ -341,7 +344,7 @@ CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_NM
 CMAKE_NM-ADVANCED:INTERNAL=1
 //number of local generators
-CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=2
+CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=1
 //ADVANCED property for variable: CMAKE_OBJCOPY
 CMAKE_OBJCOPY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_OBJDUMP
