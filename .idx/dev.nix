@@ -14,6 +14,7 @@
     pkgs.qt5.qtcharts
     pkgs.hdf5
     pkgs.gdal
+    pkgs.openssl
   ];
 
   # Sets environment variables in the workspace
