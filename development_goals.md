@@ -23,3 +23,7 @@ The primary goal is to migrate the S1XViewer application from C# to C++ and achi
     *   All UI elements and interactions.
 
 This document serves as a reminder of these goals throughout the development process.
+
+要求：
+1.使用 c++ qt 重构当前 c#代码
+2.要求 1.创建重构分支 2.使用 vcpkg/cmakelist/qt5 工具链重构 3.要求尽可能模块化、文档化 ，支持扩展
