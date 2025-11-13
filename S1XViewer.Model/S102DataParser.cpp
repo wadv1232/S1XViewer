@@ -1,6 +1,6 @@
 
 #include "S102DataParser.h"
-#include "S1XViewer.Types/S102DataPackage.h"
+#include "S102DataPackage.h"
 #include <hdf5.h>
 #include <gdal.h>
 #include <gdal_priv.h>

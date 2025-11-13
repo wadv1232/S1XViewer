@@ -1,8 +1,9 @@
-
-add_library(S1XViewer.Types
-    S1xxDataPackage.cpp
+add_library(S1XViewer.Types STATIC
+    Interfaces.h
+    GeoFeature.h
     GeoFeature.cpp
-    S102Feature.cpp
+    S1xxDataPackage.h
+    S1xxDataPackage.cpp
 )
 
 target_include_directories(S1XViewer.Types PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})

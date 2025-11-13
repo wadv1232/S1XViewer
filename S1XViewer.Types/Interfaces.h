@@ -1,30 +1,24 @@
 
-#ifndef ICOMPLEXTYPE_H
-#define ICOMPLEXTYPE_H
+#ifndef S1XVIEWER_TYPES_INTERFACES_H
+#define S1XVIEWER_TYPES_INTERFACES_H
 
 #include <string>
 #include <vector>
 
 namespace S1XViewer {
     namespace Types {
+
+        // Forward declarations
+        class IFeature;
+
+        // IComplexType
         class IComplexType {
         public:
             virtual ~IComplexType() = default;
             virtual IComplexType* deepClone() const = 0;
-            // Skipping FromXml and GetData for now, as they require more context on the XML parsing and data table libraries.
         };
-    }
-}
 
-#endif
-
-#ifndef IFEATUREOBJECTIDENTIFIER_H
-#define IFEATUREOBJECTIDENTIFIER_H
-
-#include <string>
-
-namespace S1XViewer {
-    namespace Types {
+        // IFeatureObjectIdentifier
         class IFeatureObjectIdentifier : public IComplexType {
         public:
             virtual ~IFeatureObjectIdentifier() = default;
@@ -32,20 +26,8 @@ namespace S1XViewer {
             std::string featureIdentificationNumber;
             std::string featureIdentificationSubdivision;
         };
-    }
-}
 
-#endif
-
-#ifndef ILINK_H
-#define ILINK_H
-
-#include <string>
-
-namespace S1XViewer {
-    namespace Types {
-        class IFeature; // Forward declaration
-
+        // ILink
         class ILink {
         public:
             virtual ~ILink() = default;
@@ -54,23 +36,10 @@ namespace S1XViewer {
             std::string name;
             std::string offset;
             IFeature* linkedFeature = nullptr;
-
             virtual ILink* deepClone() const = 0;
-            // Skipping FromXml for now.
         };
-    }
-}
 
-#endif
-
-#ifndef IFEATURE_H
-#define IFEATURE_H
-
-#include <string>
-#include <vector>
-
-namespace S1XViewer {
-    namespace Types {
+        // IFeature
         class IFeature {
         public:
             virtual ~IFeature() = default;
@@ -79,12 +48,24 @@ namespace S1XViewer {
             std::vector<ILink*> links;
             bool featureToolWindow = false;
             std::string featureToolWindowTemplate;
-
             virtual void clear() = 0;
             virtual IFeature* deepClone() const = 0;
-            // Skipping FromXml and GetData for now.
+        };
+
+        // IGeoFeature
+        class IGeoFeature : public IFeature {
+        public:
+            virtual ~IGeoFeature() = default;
+            virtual void Render() = 0;
+        };
+
+        // IS1xxDataPackage
+        class IS1xxDataPackage {
+        public:
+            virtual ~IS1xxDataPackage() = default;
+            std::vector<IGeoFeature*> Features;
         };
     }
 }
 
-#endif
+#endif // S1XVIEWER_TYPES_INTERFACES_H

@@ -3,6 +3,7 @@
 #define S1XXDATAPACKAGE_H
 
 #include "Interfaces.h"
+#include <string>
 #include <vector>
 
 namespace S1XViewer {
@@ -12,6 +13,7 @@ namespace S1XViewer {
             S1xxDataPackage();
             virtual ~S1xxDataPackage();
 
+            std::string fileName;
             std::vector<IGeoFeature*> Features;
         };
     }

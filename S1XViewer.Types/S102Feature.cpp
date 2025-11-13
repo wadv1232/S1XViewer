@@ -1,17 +1,15 @@
+
 #include "S102Feature.h"
 
-namespace S1XViewer
-{
-    namespace Types
-    {
-        S102Feature::S102Feature()
-        {
-            feature = new S102();
-        }
+namespace S1XViewer {
+    namespace Types {
+        S102Feature::S102Feature() {}
+        S102Feature::~S102Feature() {}
 
-        S102Feature::~S102Feature()
-        {
-            delete feature;
+        void S102Feature::clear() {}
+
+        IFeature* S102Feature::deepClone() const {
+            return new S102Feature(*this);
         }
     }
 }

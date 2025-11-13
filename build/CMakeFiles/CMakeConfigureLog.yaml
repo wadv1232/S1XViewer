@@ -1775,3 +1775,1964 @@ events:
       
       
 ...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-vhhZrm"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-vhhZrm"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-vhhZrm'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_9e6ea/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_9e6ea.dir/build.make CMakeFiles/cmTC_9e6ea.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-vhhZrm'
+        Building C object CMakeFiles/cmTC_9e6ea.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_9e6ea.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_9e6ea
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9e6ea.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_9e6ea.dir/cmake_hdf5_test.c.o -o cmTC_9e6ea 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_9e6ea.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_9e6ea.dir/build.make:99: cmTC_9e6ea] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-vhhZrm'
+        make: *** [Makefile:127: cmTC_9e6ea/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-OtZWoS"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-OtZWoS"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-OtZWoS'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_a31f2/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_a31f2.dir/build.make CMakeFiles/cmTC_a31f2.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-OtZWoS'
+        Building C object CMakeFiles/cmTC_a31f2.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_a31f2.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_a31f2
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a31f2.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_a31f2.dir/cmake_hdf5_test.c.o -o cmTC_a31f2 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_a31f2.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_a31f2.dir/build.make:99: cmTC_a31f2] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-OtZWoS'
+        make: *** [Makefile:127: cmTC_a31f2/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-fMeGf0"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-fMeGf0"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-fMeGf0'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_f3ae4/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_f3ae4.dir/build.make CMakeFiles/cmTC_f3ae4.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-fMeGf0'
+        Building C object CMakeFiles/cmTC_f3ae4.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_f3ae4.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_f3ae4
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f3ae4.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_f3ae4.dir/cmake_hdf5_test.c.o -o cmTC_f3ae4 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_f3ae4.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_f3ae4.dir/build.make:99: cmTC_f3ae4] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-fMeGf0'
+        make: *** [Makefile:127: cmTC_f3ae4/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-DsPX5J"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-DsPX5J"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-DsPX5J'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_32b9e/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_32b9e.dir/build.make CMakeFiles/cmTC_32b9e.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-DsPX5J'
+        Building C object CMakeFiles/cmTC_32b9e.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_32b9e.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_32b9e
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_32b9e.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_32b9e.dir/cmake_hdf5_test.c.o -o cmTC_32b9e 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_32b9e.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_32b9e.dir/build.make:99: cmTC_32b9e] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-DsPX5J'
+        make: *** [Makefile:127: cmTC_32b9e/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-bPTOcS"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-bPTOcS"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-bPTOcS'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_31685/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_31685.dir/build.make CMakeFiles/cmTC_31685.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-bPTOcS'
+        Building C object CMakeFiles/cmTC_31685.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_31685.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_31685
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_31685.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_31685.dir/cmake_hdf5_test.c.o -o cmTC_31685 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_31685.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_31685.dir/build.make:99: cmTC_31685] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-bPTOcS'
+        make: *** [Makefile:127: cmTC_31685/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-eJD64u"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-eJD64u"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-eJD64u'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_f71ab/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_f71ab.dir/build.make CMakeFiles/cmTC_f71ab.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-eJD64u'
+        Building C object CMakeFiles/cmTC_f71ab.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_f71ab.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_f71ab
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f71ab.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_f71ab.dir/cmake_hdf5_test.c.o -o cmTC_f71ab 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_f71ab.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_f71ab.dir/build.make:99: cmTC_f71ab] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-eJD64u'
+        make: *** [Makefile:127: cmTC_f71ab/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-CWKHTi"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-CWKHTi"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-CWKHTi'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_da3f7/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_da3f7.dir/build.make CMakeFiles/cmTC_da3f7.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-CWKHTi'
+        Building C object CMakeFiles/cmTC_da3f7.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_da3f7.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_da3f7
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_da3f7.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_da3f7.dir/cmake_hdf5_test.c.o -o cmTC_da3f7 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_da3f7.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_da3f7.dir/build.make:99: cmTC_da3f7] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-CWKHTi'
+        make: *** [Makefile:127: cmTC_da3f7/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-CKm3MO"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-CKm3MO"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-CKm3MO'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_2c218/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_2c218.dir/build.make CMakeFiles/cmTC_2c218.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-CKm3MO'
+        Building C object CMakeFiles/cmTC_2c218.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_2c218.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_2c218
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2c218.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_2c218.dir/cmake_hdf5_test.c.o -o cmTC_2c218 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_2c218.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_2c218.dir/build.make:99: cmTC_2c218] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-CKm3MO'
+        make: *** [Makefile:127: cmTC_2c218/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-Y9ZIxq"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-Y9ZIxq"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-Y9ZIxq'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_0e5cb/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_0e5cb.dir/build.make CMakeFiles/cmTC_0e5cb.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-Y9ZIxq'
+        Building C object CMakeFiles/cmTC_0e5cb.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_0e5cb.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_0e5cb
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0e5cb.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_0e5cb.dir/cmake_hdf5_test.c.o -o cmTC_0e5cb 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_0e5cb.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_0e5cb.dir/build.make:99: cmTC_0e5cb] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-Y9ZIxq'
+        make: *** [Makefile:127: cmTC_0e5cb/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-Un7FPv"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-Un7FPv"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-Un7FPv'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_1aebd/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_1aebd.dir/build.make CMakeFiles/cmTC_1aebd.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-Un7FPv'
+        Building C object CMakeFiles/cmTC_1aebd.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_1aebd.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_1aebd
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1aebd.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_1aebd.dir/cmake_hdf5_test.c.o -o cmTC_1aebd 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_1aebd.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_1aebd.dir/build.make:99: cmTC_1aebd] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-Un7FPv'
+        make: *** [Makefile:127: cmTC_1aebd/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-Ihz5zz"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-Ihz5zz"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-Ihz5zz'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_1ee7d/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_1ee7d.dir/build.make CMakeFiles/cmTC_1ee7d.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-Ihz5zz'
+        Building C object CMakeFiles/cmTC_1ee7d.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_1ee7d.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_1ee7d
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1ee7d.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_1ee7d.dir/cmake_hdf5_test.c.o -o cmTC_1ee7d 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_1ee7d.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_1ee7d.dir/build.make:99: cmTC_1ee7d] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-Ihz5zz'
+        make: *** [Makefile:127: cmTC_1ee7d/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-UfEqzC"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-UfEqzC"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-UfEqzC'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_4d3c9/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_4d3c9.dir/build.make CMakeFiles/cmTC_4d3c9.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-UfEqzC'
+        Building C object CMakeFiles/cmTC_4d3c9.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_4d3c9.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_4d3c9
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4d3c9.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_4d3c9.dir/cmake_hdf5_test.c.o -o cmTC_4d3c9 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_4d3c9.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_4d3c9.dir/build.make:99: cmTC_4d3c9] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-UfEqzC'
+        make: *** [Makefile:127: cmTC_4d3c9/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-djQv1b"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-djQv1b"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-djQv1b'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_dc95e/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_dc95e.dir/build.make CMakeFiles/cmTC_dc95e.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-djQv1b'
+        Building C object CMakeFiles/cmTC_dc95e.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_dc95e.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_dc95e
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_dc95e.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_dc95e.dir/cmake_hdf5_test.c.o -o cmTC_dc95e 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_dc95e.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_dc95e.dir/build.make:99: cmTC_dc95e] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-djQv1b'
+        make: *** [Makefile:127: cmTC_dc95e/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-8icctk"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-8icctk"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-8icctk'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_5d842/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_5d842.dir/build.make CMakeFiles/cmTC_5d842.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-8icctk'
+        Building C object CMakeFiles/cmTC_5d842.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_5d842.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_5d842
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5d842.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_5d842.dir/cmake_hdf5_test.c.o -o cmTC_5d842 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_5d842.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_5d842.dir/build.make:99: cmTC_5d842] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-8icctk'
+        make: *** [Makefile:127: cmTC_5d842/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-FP2ULC"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-FP2ULC"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-FP2ULC'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_4ba49/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_4ba49.dir/build.make CMakeFiles/cmTC_4ba49.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-FP2ULC'
+        Building C object CMakeFiles/cmTC_4ba49.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_4ba49.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_4ba49
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4ba49.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_4ba49.dir/cmake_hdf5_test.c.o -o cmTC_4ba49 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_4ba49.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_4ba49.dir/build.make:99: cmTC_4ba49] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-FP2ULC'
+        make: *** [Makefile:127: cmTC_4ba49/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-8UjabS"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-8UjabS"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-8UjabS'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_dcb17/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_dcb17.dir/build.make CMakeFiles/cmTC_dcb17.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-8UjabS'
+        Building C object CMakeFiles/cmTC_dcb17.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_dcb17.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_dcb17
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_dcb17.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_dcb17.dir/cmake_hdf5_test.c.o -o cmTC_dcb17 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_dcb17.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_dcb17.dir/build.make:99: cmTC_dcb17] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-8UjabS'
+        make: *** [Makefile:127: cmTC_dcb17/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-z0KBBm"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-z0KBBm"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-z0KBBm'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_1b566/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_1b566.dir/build.make CMakeFiles/cmTC_1b566.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-z0KBBm'
+        Building C object CMakeFiles/cmTC_1b566.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_1b566.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_1b566
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1b566.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_1b566.dir/cmake_hdf5_test.c.o -o cmTC_1b566 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_1b566.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_1b566.dir/build.make:99: cmTC_1b566] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-z0KBBm'
+        make: *** [Makefile:127: cmTC_1b566/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-59XUu9"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-59XUu9"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-59XUu9'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_8c90e/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_8c90e.dir/build.make CMakeFiles/cmTC_8c90e.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-59XUu9'
+        Building C object CMakeFiles/cmTC_8c90e.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_8c90e.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_8c90e
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8c90e.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_8c90e.dir/cmake_hdf5_test.c.o -o cmTC_8c90e 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_8c90e.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_8c90e.dir/build.make:99: cmTC_8c90e] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-59XUu9'
+        make: *** [Makefile:127: cmTC_8c90e/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-0BBVdQ"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-0BBVdQ"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-0BBVdQ'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_27a61/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_27a61.dir/build.make CMakeFiles/cmTC_27a61.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-0BBVdQ'
+        Building C object CMakeFiles/cmTC_27a61.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_27a61.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_27a61
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_27a61.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_27a61.dir/cmake_hdf5_test.c.o -o cmTC_27a61 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_27a61.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_27a61.dir/build.make:99: cmTC_27a61] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-0BBVdQ'
+        make: *** [Makefile:127: cmTC_27a61/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-bc6abO"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-bc6abO"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-bc6abO'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_f2711/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_f2711.dir/build.make CMakeFiles/cmTC_f2711.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-bc6abO'
+        Building C object CMakeFiles/cmTC_f2711.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_f2711.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_f2711
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f2711.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_f2711.dir/cmake_hdf5_test.c.o -o cmTC_f2711 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_f2711.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_f2711.dir/build.make:99: cmTC_f2711] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-bc6abO'
+        make: *** [Makefile:127: cmTC_f2711/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-Z0Mgpz"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-Z0Mgpz"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-Z0Mgpz'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_ab03e/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_ab03e.dir/build.make CMakeFiles/cmTC_ab03e.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-Z0Mgpz'
+        Building C object CMakeFiles/cmTC_ab03e.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_ab03e.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_ab03e
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ab03e.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_ab03e.dir/cmake_hdf5_test.c.o -o cmTC_ab03e 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_ab03e.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_ab03e.dir/build.make:99: cmTC_ab03e] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-Z0Mgpz'
+        make: *** [Makefile:127: cmTC_ab03e/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-p1QM5c"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-p1QM5c"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-p1QM5c'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_d1d61/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_d1d61.dir/build.make CMakeFiles/cmTC_d1d61.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-p1QM5c'
+        Building C object CMakeFiles/cmTC_d1d61.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_d1d61.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_d1d61
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d1d61.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_d1d61.dir/cmake_hdf5_test.c.o -o cmTC_d1d61 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_d1d61.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_d1d61.dir/build.make:99: cmTC_d1d61] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-p1QM5c'
+        make: *** [Makefile:127: cmTC_d1d61/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-cj8IV1"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-cj8IV1"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-cj8IV1'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_367c5/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_367c5.dir/build.make CMakeFiles/cmTC_367c5.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-cj8IV1'
+        Building C object CMakeFiles/cmTC_367c5.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_367c5.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_367c5
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_367c5.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_367c5.dir/cmake_hdf5_test.c.o -o cmTC_367c5 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_367c5.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_367c5.dir/build.make:99: cmTC_367c5] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-cj8IV1'
+        make: *** [Makefile:127: cmTC_367c5/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-zDO80K"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-zDO80K"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-zDO80K'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_d9618/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_d9618.dir/build.make CMakeFiles/cmTC_d9618.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-zDO80K'
+        Building C object CMakeFiles/cmTC_d9618.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_d9618.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_d9618
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d9618.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_d9618.dir/cmake_hdf5_test.c.o -o cmTC_d9618 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_d9618.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_d9618.dir/build.make:99: cmTC_d9618] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-zDO80K'
+        make: *** [Makefile:127: cmTC_d9618/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-lupa5i"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-lupa5i"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-lupa5i'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_63162/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_63162.dir/build.make CMakeFiles/cmTC_63162.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-lupa5i'
+        Building C object CMakeFiles/cmTC_63162.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_63162.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_63162
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_63162.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_63162.dir/cmake_hdf5_test.c.o -o cmTC_63162 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_63162.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_63162.dir/build.make:99: cmTC_63162] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-lupa5i'
+        make: *** [Makefile:127: cmTC_63162/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-nZ2xkz"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-nZ2xkz"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-nZ2xkz'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_1c726/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_1c726.dir/build.make CMakeFiles/cmTC_1c726.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-nZ2xkz'
+        Building C object CMakeFiles/cmTC_1c726.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_1c726.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_1c726
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1c726.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_1c726.dir/cmake_hdf5_test.c.o -o cmTC_1c726 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_1c726.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_1c726.dir/build.make:99: cmTC_1c726] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-nZ2xkz'
+        make: *** [Makefile:127: cmTC_1c726/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-xOKdet"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-xOKdet"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-xOKdet'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_cbe88/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_cbe88.dir/build.make CMakeFiles/cmTC_cbe88.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-xOKdet'
+        Building C object CMakeFiles/cmTC_cbe88.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_cbe88.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_cbe88
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_cbe88.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_cbe88.dir/cmake_hdf5_test.c.o -o cmTC_cbe88 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_cbe88.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_cbe88.dir/build.make:99: cmTC_cbe88] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-xOKdet'
+        make: *** [Makefile:127: cmTC_cbe88/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-32ZXkd"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-32ZXkd"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-32ZXkd'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_8f0cb/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_8f0cb.dir/build.make CMakeFiles/cmTC_8f0cb.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-32ZXkd'
+        Building C object CMakeFiles/cmTC_8f0cb.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_8f0cb.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_8f0cb
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8f0cb.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_8f0cb.dir/cmake_hdf5_test.c.o -o cmTC_8f0cb 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_8f0cb.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_8f0cb.dir/build.make:99: cmTC_8f0cb] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-32ZXkd'
+        make: *** [Makefile:127: cmTC_8f0cb/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-1WYbnV"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-1WYbnV"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-1WYbnV'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_bdd3c/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_bdd3c.dir/build.make CMakeFiles/cmTC_bdd3c.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-1WYbnV'
+        Building C object CMakeFiles/cmTC_bdd3c.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_bdd3c.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_bdd3c
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_bdd3c.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_bdd3c.dir/cmake_hdf5_test.c.o -o cmTC_bdd3c 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_bdd3c.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_bdd3c.dir/build.make:99: cmTC_bdd3c] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-1WYbnV'
+        make: *** [Makefile:127: cmTC_bdd3c/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-e187Z3"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-e187Z3"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-e187Z3'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_ea5bf/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_ea5bf.dir/build.make CMakeFiles/cmTC_ea5bf.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-e187Z3'
+        Building C object CMakeFiles/cmTC_ea5bf.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_ea5bf.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_ea5bf
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ea5bf.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_ea5bf.dir/cmake_hdf5_test.c.o -o cmTC_ea5bf 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_ea5bf.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_ea5bf.dir/build.make:99: cmTC_ea5bf] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-e187Z3'
+        make: *** [Makefile:127: cmTC_ea5bf/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-SN5ydW"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-SN5ydW"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-SN5ydW'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_65090/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_65090.dir/build.make CMakeFiles/cmTC_65090.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-SN5ydW'
+        Building C object CMakeFiles/cmTC_65090.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_65090.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_65090
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_65090.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_65090.dir/cmake_hdf5_test.c.o -o cmTC_65090 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_65090.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_65090.dir/build.make:99: cmTC_65090] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-SN5ydW'
+        make: *** [Makefile:127: cmTC_65090/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-RB5Erc"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-RB5Erc"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-RB5Erc'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_e4325/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_e4325.dir/build.make CMakeFiles/cmTC_e4325.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-RB5Erc'
+        Building C object CMakeFiles/cmTC_e4325.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_e4325.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_e4325
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e4325.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_e4325.dir/cmake_hdf5_test.c.o -o cmTC_e4325 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_e4325.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_e4325.dir/build.make:99: cmTC_e4325] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-RB5Erc'
+        make: *** [Makefile:127: cmTC_e4325/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-FNgP8b"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-FNgP8b"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-FNgP8b'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_a15b2/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_a15b2.dir/build.make CMakeFiles/cmTC_a15b2.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-FNgP8b'
+        Building C object CMakeFiles/cmTC_a15b2.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_a15b2.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_a15b2
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a15b2.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_a15b2.dir/cmake_hdf5_test.c.o -o cmTC_a15b2 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_a15b2.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_a15b2.dir/build.make:99: cmTC_a15b2] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-FNgP8b'
+        make: *** [Makefile:127: cmTC_a15b2/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-AxuGGu"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-AxuGGu"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-AxuGGu'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_3666c/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_3666c.dir/build.make CMakeFiles/cmTC_3666c.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-AxuGGu'
+        Building C object CMakeFiles/cmTC_3666c.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_3666c.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_3666c
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3666c.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_3666c.dir/cmake_hdf5_test.c.o -o cmTC_3666c 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_3666c.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_3666c.dir/build.make:99: cmTC_3666c] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-AxuGGu'
+        make: *** [Makefile:127: cmTC_3666c/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-kbe3xW"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-kbe3xW"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-kbe3xW'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_dcd4e/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_dcd4e.dir/build.make CMakeFiles/cmTC_dcd4e.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-kbe3xW'
+        Building C object CMakeFiles/cmTC_dcd4e.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_dcd4e.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_dcd4e
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_dcd4e.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_dcd4e.dir/cmake_hdf5_test.c.o -o cmTC_dcd4e 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_dcd4e.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_dcd4e.dir/build.make:99: cmTC_dcd4e] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-kbe3xW'
+        make: *** [Makefile:127: cmTC_dcd4e/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-Dwkmiy"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-Dwkmiy"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-Dwkmiy'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_966e9/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_966e9.dir/build.make CMakeFiles/cmTC_966e9.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-Dwkmiy'
+        Building C object CMakeFiles/cmTC_966e9.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_966e9.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_966e9
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_966e9.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_966e9.dir/cmake_hdf5_test.c.o -o cmTC_966e9 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_966e9.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_966e9.dir/build.make:99: cmTC_966e9] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-Dwkmiy'
+        make: *** [Makefile:127: cmTC_966e9/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:238 (try_compile)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:608 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:10 (find_package)"
+    directories:
+      source: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-yfqd3a"
+      binary: "/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-yfqd3a"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-yfqd3a'
+        
+        Run Build Command(s): /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E env VERBOSE=1 /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make -f Makefile cmTC_77ad7/fast
+        /nix/store/w9v3jmfwl6dc96l2p6k6c0lc6affyxi1-gnumake-4.4.1/bin/make  -f CMakeFiles/cmTC_77ad7.dir/build.make CMakeFiles/cmTC_77ad7.dir/build
+        make[1]: Entering directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-yfqd3a'
+        Building C object CMakeFiles/cmTC_77ad7.dir/cmake_hdf5_test.c.o
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc    -o CMakeFiles/cmTC_77ad7.dir/cmake_hdf5_test.c.o -c /home/user/S1XViewer/build/CMakeFiles/hdf5/cmake_hdf5_test.c
+        Linking C executable cmTC_77ad7
+        /nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/bin/cmake -E cmake_link_script CMakeFiles/cmTC_77ad7.dir/link.txt --verbose=1
+        /nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/gcc CMakeFiles/cmTC_77ad7.dir/cmake_hdf5_test.c.o -o cmTC_77ad7 
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: CMakeFiles/cmTC_77ad7.dir/cmake_hdf5_test.c.o: in function `main':
+        cmake_hdf5_test.c:(.text.startup+0x14): undefined reference to `H5check_version'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x19): undefined reference to `H5open'
+        /nix/store/gq2jlkp55ish3sj8janvnpj56ky5snbq-binutils-2.40/bin/ld: cmake_hdf5_test.c:(.text.startup+0x2e): undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        make[1]: *** [CMakeFiles/cmTC_77ad7.dir/build.make:99: cmTC_77ad7] Error 1
+        make[1]: Leaving directory '/home/user/S1XViewer/build/CMakeFiles/CMakeScratch/TryCompile-yfqd3a'
+        make: *** [Makefile:127: cmTC_77ad7/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:360 (message)"
+      - "/nix/store/4sq3k31k0l4axjlnmfgxqgyzhhi0lyvz-cmake-3.27.7/share/cmake-3.27/Modules/FindHDF5.cmake:658 (_HDF5_invoke_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    message: |
+      HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+      
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/h5cc
+      dir is /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev
+      /nix/store/lf6zgh087l9314k3sqr8cw579kbp8sns-hdf5-1.14.3-dev/bin/h5cc: line 47: /nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-gcc-wrapper-12.3.0/bin/gcc: No such file or directory
+...

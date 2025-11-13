@@ -26,4 +26,13 @@ This document serves as a reminder of these goals throughout the development pro
 
 要求：
 1.使用 c++ qt 重构当前 c#代码
-2.要求 1.创建重构分支 2.使用 vcpkg/cmakelist/qt5 工具链重构 3.要求尽可能模块化、文档化 ，支持扩展
+2.要求 1.创建重构分支 2.使用 cmakelist/qt5 工具链重构 3.要求尽可能模块化、文档化 ，支持扩展
+
+在bash上运行需要 cmake 必须使用
+1.nix-shell 启动/home/user/S1XViewer/shell.nix 环境
+2.nix-shell shell.nix --run "mkdir -p build && cd build && cmake .. && make"
+
+目标：1.需要确保编译没有错误 2.需要完成所有重构 3.细化和完善todolist.md 4.遵循todolist.md完成所有任务 并且要求 通过所有测试
+
+文档：
+详细信息参考/home/user/S1XViewer/REFACTORING.md

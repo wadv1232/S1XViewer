@@ -5,11 +5,14 @@
 #include "Point.h"
 #include "Surface.h"
 #include <vector>
+#include <QXmlStreamReader>
 
 namespace S1XViewer
 {
     namespace Types
     {
+        class XmlDataPackage;
+
         class S102 : public GeoFeatureBase
         {
         public:
@@ -21,6 +24,8 @@ namespace S1XViewer
             Point origin;
             std::vector<Point> points;
             Surface surface;
+
+            void read(QXmlStreamReader &xmlReader, XmlDataPackage *dataPackage) override;
         };
     }
 }

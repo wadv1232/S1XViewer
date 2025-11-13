@@ -117,210 +117,66 @@ depend:
 .PHONY : depend
 
 # Convenience name for target.
-S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/rule:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/rule
-.PHONY : S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/rule
+S1XViewer.Types/CMakeFiles/S1XViewer.Types.dir/rule:
+	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 S1XViewer.Types/CMakeFiles/S1XViewer.Types.dir/rule
+.PHONY : S1XViewer.Types/CMakeFiles/S1XViewer.Types.dir/rule
 
 # Convenience name for target.
-S1XViewerTypes: S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/rule
-.PHONY : S1XViewerTypes
+S1XViewer.Types: S1XViewer.Types/CMakeFiles/S1XViewer.Types.dir/rule
+.PHONY : S1XViewer.Types
 
 # fast build rule for target.
-S1XViewerTypes/fast:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build
-.PHONY : S1XViewerTypes/fast
+S1XViewer.Types/fast:
+	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewer.Types.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewer.Types.dir/build
+.PHONY : S1XViewer.Types/fast
 
-S102.o: S102.cpp.o
-.PHONY : S102.o
-
-# target to build an object file
-S102.cpp.o:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/S102.cpp.o
-.PHONY : S102.cpp.o
-
-S102.i: S102.cpp.i
-.PHONY : S102.i
-
-# target to preprocess a source file
-S102.cpp.i:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/S102.cpp.i
-.PHONY : S102.cpp.i
-
-S102.s: S102.cpp.s
-.PHONY : S102.s
-
-# target to generate assembly for a file
-S102.cpp.s:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/S102.cpp.s
-.PHONY : S102.cpp.s
-
-S102Feature.o: S102Feature.cpp.o
-.PHONY : S102Feature.o
+GeoFeature.o: GeoFeature.cpp.o
+.PHONY : GeoFeature.o
 
 # target to build an object file
-S102Feature.cpp.o:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/S102Feature.cpp.o
-.PHONY : S102Feature.cpp.o
+GeoFeature.cpp.o:
+	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewer.Types.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewer.Types.dir/GeoFeature.cpp.o
+.PHONY : GeoFeature.cpp.o
 
-S102Feature.i: S102Feature.cpp.i
-.PHONY : S102Feature.i
+GeoFeature.i: GeoFeature.cpp.i
+.PHONY : GeoFeature.i
 
 # target to preprocess a source file
-S102Feature.cpp.i:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/S102Feature.cpp.i
-.PHONY : S102Feature.cpp.i
+GeoFeature.cpp.i:
+	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewer.Types.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewer.Types.dir/GeoFeature.cpp.i
+.PHONY : GeoFeature.cpp.i
 
-S102Feature.s: S102Feature.cpp.s
-.PHONY : S102Feature.s
+GeoFeature.s: GeoFeature.cpp.s
+.PHONY : GeoFeature.s
 
 # target to generate assembly for a file
-S102Feature.cpp.s:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/S102Feature.cpp.s
-.PHONY : S102Feature.cpp.s
+GeoFeature.cpp.s:
+	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewer.Types.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewer.Types.dir/GeoFeature.cpp.s
+.PHONY : GeoFeature.cpp.s
 
-S104.o: S104.cpp.o
-.PHONY : S104.o
+S1xxDataPackage.o: S1xxDataPackage.cpp.o
+.PHONY : S1xxDataPackage.o
 
 # target to build an object file
-S104.cpp.o:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/S104.cpp.o
-.PHONY : S104.cpp.o
+S1xxDataPackage.cpp.o:
+	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewer.Types.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewer.Types.dir/S1xxDataPackage.cpp.o
+.PHONY : S1xxDataPackage.cpp.o
 
-S104.i: S104.cpp.i
-.PHONY : S104.i
-
-# target to preprocess a source file
-S104.cpp.i:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/S104.cpp.i
-.PHONY : S104.cpp.i
-
-S104.s: S104.cpp.s
-.PHONY : S104.s
-
-# target to generate assembly for a file
-S104.cpp.s:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/S104.cpp.s
-.PHONY : S104.cpp.s
-
-S104Feature.o: S104Feature.cpp.o
-.PHONY : S104Feature.o
-
-# target to build an object file
-S104Feature.cpp.o:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/S104Feature.cpp.o
-.PHONY : S104Feature.cpp.o
-
-S104Feature.i: S104Feature.cpp.i
-.PHONY : S104Feature.i
+S1xxDataPackage.i: S1xxDataPackage.cpp.i
+.PHONY : S1xxDataPackage.i
 
 # target to preprocess a source file
-S104Feature.cpp.i:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/S104Feature.cpp.i
-.PHONY : S104Feature.cpp.i
+S1xxDataPackage.cpp.i:
+	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewer.Types.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewer.Types.dir/S1xxDataPackage.cpp.i
+.PHONY : S1xxDataPackage.cpp.i
 
-S104Feature.s: S104Feature.cpp.s
-.PHONY : S104Feature.s
-
-# target to generate assembly for a file
-S104Feature.cpp.s:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/S104Feature.cpp.s
-.PHONY : S104Feature.cpp.s
-
-S111.o: S111.cpp.o
-.PHONY : S111.o
-
-# target to build an object file
-S111.cpp.o:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/S111.cpp.o
-.PHONY : S111.cpp.o
-
-S111.i: S111.cpp.i
-.PHONY : S111.i
-
-# target to preprocess a source file
-S111.cpp.i:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/S111.cpp.i
-.PHONY : S111.cpp.i
-
-S111.s: S111.cpp.s
-.PHONY : S111.s
+S1xxDataPackage.s: S1xxDataPackage.cpp.s
+.PHONY : S1xxDataPackage.s
 
 # target to generate assembly for a file
-S111.cpp.s:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/S111.cpp.s
-.PHONY : S111.cpp.s
-
-S111Feature.o: S111Feature.cpp.o
-.PHONY : S111Feature.o
-
-# target to build an object file
-S111Feature.cpp.o:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/S111Feature.cpp.o
-.PHONY : S111Feature.cpp.o
-
-S111Feature.i: S111Feature.cpp.i
-.PHONY : S111Feature.i
-
-# target to preprocess a source file
-S111Feature.cpp.i:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/S111Feature.cpp.i
-.PHONY : S111Feature.cpp.i
-
-S111Feature.s: S111Feature.cpp.s
-.PHONY : S111Feature.s
-
-# target to generate assembly for a file
-S111Feature.cpp.s:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/S111Feature.cpp.s
-.PHONY : S111Feature.cpp.s
-
-S124.o: S124.cpp.o
-.PHONY : S124.o
-
-# target to build an object file
-S124.cpp.o:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/S124.cpp.o
-.PHONY : S124.cpp.o
-
-S124.i: S124.cpp.i
-.PHONY : S124.i
-
-# target to preprocess a source file
-S124.cpp.i:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/S124.cpp.i
-.PHONY : S124.cpp.i
-
-S124.s: S124.cpp.s
-.PHONY : S124.s
-
-# target to generate assembly for a file
-S124.cpp.s:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/S124.cpp.s
-.PHONY : S124.cpp.s
-
-S124Feature.o: S124Feature.cpp.o
-.PHONY : S124Feature.o
-
-# target to build an object file
-S124Feature.cpp.o:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/S124Feature.cpp.o
-.PHONY : S124Feature.cpp.o
-
-S124Feature.i: S124Feature.cpp.i
-.PHONY : S124Feature.i
-
-# target to preprocess a source file
-S124Feature.cpp.i:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/S124Feature.cpp.i
-.PHONY : S124Feature.cpp.i
-
-S124Feature.s: S124Feature.cpp.s
-.PHONY : S124Feature.s
-
-# target to generate assembly for a file
-S124Feature.cpp.s:
-	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir/S124Feature.cpp.s
-.PHONY : S124Feature.cpp.s
+S1xxDataPackage.cpp.s:
+	cd /home/user/S1XViewer/build && $(MAKE) $(MAKESILENT) -f S1XViewer.Types/CMakeFiles/S1XViewer.Types.dir/build.make S1XViewer.Types/CMakeFiles/S1XViewer.Types.dir/S1xxDataPackage.cpp.s
+.PHONY : S1xxDataPackage.cpp.s
 
 # Help Target
 help:
@@ -330,31 +186,13 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
-	@echo "... S1XViewerTypes"
-	@echo "... S102.o"
-	@echo "... S102.i"
-	@echo "... S102.s"
-	@echo "... S102Feature.o"
-	@echo "... S102Feature.i"
-	@echo "... S102Feature.s"
-	@echo "... S104.o"
-	@echo "... S104.i"
-	@echo "... S104.s"
-	@echo "... S104Feature.o"
-	@echo "... S104Feature.i"
-	@echo "... S104Feature.s"
-	@echo "... S111.o"
-	@echo "... S111.i"
-	@echo "... S111.s"
-	@echo "... S111Feature.o"
-	@echo "... S111Feature.i"
-	@echo "... S111Feature.s"
-	@echo "... S124.o"
-	@echo "... S124.i"
-	@echo "... S124.s"
-	@echo "... S124Feature.o"
-	@echo "... S124Feature.i"
-	@echo "... S124Feature.s"
+	@echo "... S1XViewer.Types"
+	@echo "... GeoFeature.o"
+	@echo "... GeoFeature.i"
+	@echo "... GeoFeature.s"
+	@echo "... S1xxDataPackage.o"
+	@echo "... S1xxDataPackage.i"
+	@echo "... S1xxDataPackage.s"
 .PHONY : help
 
 

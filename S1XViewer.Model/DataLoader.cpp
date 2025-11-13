@@ -3,44 +3,51 @@
 #include "DataPackageParser.h"
 #include "FeatureFactory.h"
 #include "S1XViewer.Types/S1xxDataPackage.h"
-#include <tinyxml2.h>
-#include <pugixml.hpp>
-
-using namespace tinyxml2;
+#include <QFile>
+#include <QXmlQuery>
+#include <QXmlSerializer>
+#include <QBuffer>
+#include <vector>
+#include <QXmlResultItems>
 
 namespace S1XViewer {
     namespace Model {
+
         DataLoader::DataLoader() {}
 
         S1XViewer::Types::IFeature* DataLoader::load(const std::string& fileName) {
-            DataPackageParser parser;
-            std::vector<Types::IS1xxDataPackage*> dataPackages = parser.Parse(fileName);
+            S1XViewer::Model::DataPackageParser parser;
+            std::vector<S1XViewer::Types::IS1xxDataPackage*> dataPackages = parser.Parse(fileName);
 
             if (dataPackages.empty()) {
                 return nullptr;
             }
 
-            // For simplicity, we'll just use the first data package.
-            Types::IS1xxDataPackage* dataPackage = dataPackages[0];
+            S1XViewer::Types::IS1xxDataPackage* dataPackage = dataPackages[0];
+            std::string filePath = static_cast<S1XViewer::Types::S1xxDataPackage*>(dataPackage)->fileName;
 
-            pugi::xml_document doc;
-            pugi::xml_parse_result result = doc.load_file(dataPackage->fileName.c_str());
-
-            if (!result) {
+            QFile file(filePath.c_str());
+            if (!file.open(QIODevice::ReadOnly)) {
                 return nullptr;
             }
 
-            pugi::xml_node root = doc.child("S100_ExchangeSet");
-            if (!root) {
+            QXmlQuery query;
+            query.setFocus(&file);
+            query.setQuery("doc('" + QString(filePath.c_str()) + "')/S100_ExchangeSet/S100_Dataset/S100_DatasetMetadata/feature");
+
+            if (!query.isValid()) {
                 return nullptr;
             }
 
-            pugi::xml_node featureNode = root.child("S100_Dataset").child("S100_DatasetMetadata").child("feature");
-            if (!featureNode) {
-                return nullptr;
+            QXmlResultItems items;
+            query.evaluateTo(&items);
+            QXmlItem item = items.next();
+
+            if (!item.isNull()) {
+                 return S1XViewer::Model::FeatureFactory::FromXml(item);
             }
 
-            return FeatureFactory::FromXml(featureNode);
+            return nullptr;
         }
     }
 }

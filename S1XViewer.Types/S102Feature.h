@@ -1,21 +1,20 @@
+
 #ifndef S102FEATURE_H
 #define S102FEATURE_H
 
-#include "S102.h"
+#include "GeoFeature.h"
 
-namespace S1XViewer
-{
-    namespace Types
-    {
-        class S102Feature
-        {
+namespace S1XViewer {
+    namespace Types {
+        class S102Feature : public GeoFeature {
         public:
             S102Feature();
             virtual ~S102Feature();
 
-            S102* feature;
+            void clear() override;
+            IFeature* deepClone() const override;
         };
     }
 }
 
-#endif // S102FEATURE_H
+#endif

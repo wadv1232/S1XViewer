@@ -1,0 +1,2 @@
+/nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/ar qc libS1XViewer.Types.a CMakeFiles/S1XViewer.Types.dir/GeoFeature.cpp.o CMakeFiles/S1XViewer.Types.dir/S1xxDataPackage.cpp.o
+/nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/ranlib libS1XViewer.Types.a

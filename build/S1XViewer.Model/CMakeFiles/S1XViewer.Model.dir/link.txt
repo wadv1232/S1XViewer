@@ -1,0 +1,2 @@
+/nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/ar qc libS1XViewer.Model.a CMakeFiles/S1XViewer.Model.dir/DataParserBase.cpp.o CMakeFiles/S1XViewer.Model.dir/S102DataParser.cpp.o CMakeFiles/S1XViewer.Model.dir/FeatureFactory.cpp.o CMakeFiles/S1XViewer.Model.dir/DataPackageParser.cpp.o CMakeFiles/S1XViewer.Model.dir/DataLoader.cpp.o
+/nix/store/zd2viirgdm4ffgipgpslmysmlzs6fscb-gcc-wrapper-12.3.0/bin/ranlib libS1XViewer.Model.a

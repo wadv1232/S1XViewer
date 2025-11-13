@@ -1,5 +1,12 @@
 /home/user/S1XViewer/build/CMakeFiles/edit_cache.dir
 /home/user/S1XViewer/build/CMakeFiles/rebuild_cache.dir
-/home/user/S1XViewer/build/S1XViewer.Types/CMakeFiles/S1XViewerTypes.dir
+/home/user/S1XViewer/build/S1XViewer.Types/CMakeFiles/S1XViewer.Types.dir
 /home/user/S1XViewer/build/S1XViewer.Types/CMakeFiles/edit_cache.dir
 /home/user/S1XViewer/build/S1XViewer.Types/CMakeFiles/rebuild_cache.dir
+/home/user/S1XViewer/build/S1XViewer.Model/CMakeFiles/S1XViewer.Model.dir
+/home/user/S1XViewer/build/S1XViewer.Model/CMakeFiles/edit_cache.dir
+/home/user/S1XViewer/build/S1XViewer.Model/CMakeFiles/rebuild_cache.dir
+/home/user/S1XViewer/build/S1XViewer/CMakeFiles/S1XViewer.dir
+/home/user/S1XViewer/build/S1XViewer/CMakeFiles/edit_cache.dir
+/home/user/S1XViewer/build/S1XViewer/CMakeFiles/rebuild_cache.dir
+/home/user/S1XViewer/build/S1XViewer/CMakeFiles/S1XViewer_autogen.dir
