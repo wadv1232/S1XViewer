@@ -1,1 +1,23 @@
-#ifndef FEATUREBASE_H\n#define FEATUREBASE_H\n\n#include \"ComplexTypeBase.h\"\n#include \"Geometry.h\"\n\include <QString>\n\nnamespace S1XViewer\n{\n    namespace Types\n    {\n        class FeatureBase : public ComplexTypeBase\n        {\n        public:\n            virtual ~FeatureBase() {};\n\n            QString id;\n            Geometry *geometry;\n        };\n    }\n}\n\n#endif // FEATUREBASE_H\n
+#ifndef FEATUREBASE_H
+#define FEATUREBASE_H
+
+#include "ComplexTypeBase.h"
+#include "Geometry.h"
+#include <QString>
+
+namespace S1XViewer
+{
+    namespace Types
+    {
+        class FeatureBase : public ComplexTypeBase
+        {
+        public:
+            virtual ~FeatureBase() {};
+
+            QString id;
+            Geometry *geometry;
+        };
+    }
+}
+
+#endif // FEATUREBASE_H

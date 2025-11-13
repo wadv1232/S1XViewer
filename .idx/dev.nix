@@ -4,6 +4,7 @@
 
   # Use https://search.nixos.org/packages to find packages
   packages = [
+    pkgs.dotnet-sdk
     pkgs.gcc
     pkgs.cmake
     pkgs.qt5.qtbase
